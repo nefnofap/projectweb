@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEX FLOW — Trade Where Dealers Are Forced to Hedge</title>
+  <meta name="description" content="Daily pre-market briefs, live GEX & dealer gamma levels, quant flows, and mentorship. Pine Script indicator + Chrome extension that draws live call wall, put wall, HVL strike, and gamma flip on your chart." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background glow / swirl -->
+  <div class="bg-swirl" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="logo.svg" alt="" class="brand-mark" aria-hidden="true" />
+        <span class="brand-name">GEX&nbsp;FLOW</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#pricing">Pricing</a>
+        <a href="#gex">GEX Levels</a>
+        <a href="#features">Features</a>
+        <a href="#mentorship">Mentorship</a>
+        <a href="#discord" class="nav-cta">Join Discord</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="pill-badge">Live dealer-gamma intelligence</div>
+      <h1 class="hero-title">
+        Trade where dealers<br />are <span class="metallic">forced to hedge.</span>
+      </h1>
+      <div class="glass hero-card">
+        <h2 class="hero-card-title">Know the levels that actually move price</h2>
+        <p>
+          Live GEX &amp; dealer gamma exposure, expected-move bands, VWAP regime,
+          AI news bias and a daily pre-market brief — so you stop guessing and
+          start trading the map the market makers are forced to follow.
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">Get started <span aria-hidden="true">→</span></a>
+          <a href="#gex" class="btn btn-ghost">See GEX Levels</a>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>4</strong><span>Key dealer levels drawn live</span></div>
+        <div><strong>Daily</strong><span>Pre-market brief before the bell</span></div>
+        <div><strong>$0</strong><span>To start in the free Discord</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Plans</span>
+        <h2>Start free. Scale into the edge.</h2>
+        <p class="muted">Pick the level of intel you need. Cancel anytime.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Initiate -->
+        <article class="glass plan">
+          <header class="plan-head">
+            <h3>Initiate</h3>
+            <div class="price"><span class="amount">Free</span></div>
+            <p class="plan-sub">The daily edge to start your session right.</p>
+          </header>
+          <ul class="plan-list">
+            <li>Daily pre-market brief</li>
+            <li>Core macro snapshot</li>
+            <li>VIX &amp; DXY context</li>
+            <li>Discord access</li>
+          </ul>
+          <a href="#discord" class="btn btn-ghost full">Join free</a>
+        </article>
+
+        <!-- Edge (featured) -->
+        <article class="glass plan plan-featured">
+          <div class="plan-tag">Most popular</div>
+          <header class="plan-head">
+            <h3>Edge</h3>
+            <div class="price"><span class="amount">$49</span><span class="per">/month</span></div>
+            <p class="plan-sub">The full dealer-flow terminal.</p>
+          </header>
+          <ul class="plan-list">
+            <li><em>Everything in Initiate</em></li>
+            <li>GEX &amp; dealer levels</li>
+            <li>Expected move bands</li>
+            <li>VWAP regime classifier</li>
+            <li>AI news bias</li>
+            <li>Quant bot greeks + flows</li>
+            <li>Weekly playbook</li>
+          </ul>
+          <a href="#discord" class="btn btn-primary full">Get the edge <span aria-hidden="true">→</span></a>
+        </article>
+
+        <!-- Mentorship -->
+        <article class="glass plan" id="mentorship">
+          <header class="plan-head">
+            <h3>Mentorship</h3>
+            <div class="price"><span class="amount">$100</span><span class="per">/month</span></div>
+            <p class="plan-sub">Or <strong>$300</strong> one-time for permanent access.</p>
+          </header>
+          <ul class="plan-list">
+            <li>1-on-1 guidance &amp; reviews</li>
+            <li>Build your own GEX playbook</li>
+            <li>Live trade walk-throughs</li>
+            <li>Direct mentor access</li>
+            <li>Everything in Edge included</li>
+          </ul>
+          <div class="plan-dual">
+            <a href="#discord" class="btn btn-ghost">$100 / month</a>
+            <a href="#discord" class="btn btn-primary">$300 permanent</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEX Levels product -->
+  <section class="section" id="gex">
+    <div class="container">
+      <div class="glass gex-card">
+        <div class="gex-copy">
+          <span class="eyebrow">Flagship tool</span>
+          <h2 class="metallic-soft">GEX Levels</h2>
+          <p class="gex-lead">Dealer gamma exposure levels, drawn live.</p>
+          <p class="muted">
+            A Pine Script indicator <strong>+ Chrome extension</strong> that plots live
+            GEX levels right on your chart — <strong>call wall</strong>,
+            <strong>put wall</strong>, <strong>HVL strike</strong>, and the
+            <strong>gamma flip</strong>. Know exactly where dealers are forced to hedge.
+          </p>
+          <div class="hero-actions">
+            <a href="#discord" class="btn btn-primary">Get GEX Levels <span aria-hidden="true">→</span></a>
+            <a href="#features" class="btn btn-ghost">How it works</a>
+          </div>
+        </div>
+
+        <div class="gex-levels" aria-hidden="true">
+          <div class="lvl lvl-call"><span>Call Wall</span><b>5,650</b></div>
+          <div class="lvl lvl-flip"><span>Gamma Flip</span><b>5,540</b></div>
+          <div class="lvl lvl-hvl"><span>HVL Strike</span><b>5,500</b></div>
+          <div class="lvl lvl-put"><span>Put Wall</span><b>5,420</b></div>
+          <div class="price-tick"><span>SPX</span><b>5,562.40</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What you get</span>
+        <h2>An unfair view of the order flow.</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="glass feature">
+          <h3>GEX &amp; Dealer Levels</h3>
+          <p>Call wall, put wall, HVL strike and gamma flip mapped live to your chart.</p>
+        </div>
+        <div class="glass feature">
+          <h3>Expected Move Bands</h3>
+          <p>Daily and weekly expected ranges so you size and target with context.</p>
+        </div>
+        <div class="glass feature">
+          <h3>VWAP Regime Classifier</h3>
+          <p>Instantly know if price is in trend, balance, or reversion regime.</p>
+        </div>
+        <div class="glass feature">
+          <h3>AI News Bias</h3>
+          <p>Headlines scored for directional bias before they hit your feed.</p>
+        </div>
+        <div class="glass feature">
+          <h3>Quant Bot — Greeks &amp; Flows</h3>
+          <p>Real-time greeks and options flow surfaced by the quant engine.</p>
+        </div>
+        <div class="glass feature">
+          <h3>Weekly Playbook</h3>
+          <p>Your game plan for the week: levels, scenarios, and key catalysts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discord CTA -->
+  <section class="section" id="discord">
+    <div class="container">
+      <div class="glass cta-card">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <h2>Trade the levels dealers can't ignore.</h2>
+        <p class="muted">Join the free Discord, get the daily brief, and upgrade when you're ready.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary" id="discordBtn">Join the Discord <span aria-hidden="true">→</span></a>
+          <a href="#pricing" class="btn btn-ghost">Compare plans</a>
+        </div>
+        <p class="cta-note">Replace the link with your real Discord invite — see README.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="glass footer-card">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="brand">
+              <img src="logo.svg" alt="" class="brand-mark" aria-hidden="true" />
+              <span class="brand-name">GEX&nbsp;FLOW</span>
+            </a>
+            <p class="muted">Dealer-gamma intelligence, daily briefs, and mentorship for serious traders.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#gex">GEX Levels</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#discord">Discord</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Plans</h4>
+            <a href="#pricing">Initiate (Free)</a>
+            <a href="#pricing">Edge</a>
+            <a href="#mentorship">Mentorship</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Tools</h4>
+            <a href="#gex">Pine Script indicator</a>
+            <a href="#gex">Chrome extension</a>
+            <a href="#features">Quant bot</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="muted small">© <span id="year"></span> GEX FLOW. For educational purposes only — not financial advice.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
